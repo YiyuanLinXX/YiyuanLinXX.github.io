@@ -76,6 +76,7 @@ My unparalleled emotional sponsor: Xunyu Luo.
 </div>
 
 # News
+- 2026/11 — The **Cornell Center for Agricultural Robotics and Intelligence** (**CARI**) officially launched, building on the work of the CAIR Lab. From CAIR to CARI, we continue to *care* about technology and agriculture as we *carry* robotics and AI into the field. [<a href="https://lnkd.in/p/gduYjbhW">news 1</a>] [<a href="https://lnkd.in/p/gNFdhN8d">news 2</a>] [<a href="https://lnkd.in/p/gQ9YX9yE">news 3</a>] [<a href="https://news.cornell.edu/stories/2026/11/new-cornell-center-farms-out-robots">news 4</a>]
 - 2026/10 — I was selected as the inaugural CoPAIR Fellow for Communities of Practice for AI-enabled Research (CoPAIRs) at Cornell University
 - 2026/08 — I passed my PhD A Exam at Cornell ECE.
 - 2026/07 — Our paper, *Robot-enabled field phenotyping of grape Berry cluster color using Multimodal Vision Foundation models for genetic mapping*, received the **1st Place in the 2026 AOCABFE Student Paper Competition** and **2nd Place in the 2026 AOCABFE Student Research Presentation Competition**
